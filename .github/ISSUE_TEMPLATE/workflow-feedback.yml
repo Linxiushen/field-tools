@@ -1,0 +1,49 @@
+name: Workflow feedback or bug
+description: Share one specific workflow problem using synthetic examples only.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not attach real customer exports, names, contact details, bank records, identity documents, passwords or tokens. Use invented IDs and amounts."
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool?
+      options:
+        - Settlement CSV comparison
+        - Shinjuku pickup action card
+        - Case Desk handoff
+    validations:
+      required: true
+  - type: textarea
+    id: current_task
+    attributes:
+      label: What task are you personally trying to complete?
+      description: Describe one step and what your current tool already does; no personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Synthetic example and expected result
+      description: Use invented references and amounts. Describe actual versus expected behaviour.
+    validations:
+      required: true
+  - type: dropdown
+    id: usage
+    attributes:
+      label: Have you tried this release?
+      options:
+        - Not yet
+        - Built-in synthetic example only
+        - My own permitted generic test data
+        - A second separate task
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public-feedback check
+      options:
+        - label: I have not included real customer data, personal documents, bank records or secrets.
+          required: true
