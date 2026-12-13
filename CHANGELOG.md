@@ -1,5 +1,10 @@
 # Releases
 
+## v0.1.1 — 2026-12-13
+
+- Added a direct public feedback link at the point where the Morocco CSV tool asks about unsupported export fields. The page states that GitHub login is needed and only invented examples may be shared.
+- CSV comparison, accepted fields and local processing are unchanged. No customer validation is claimed.
+
 ## v0.1.0 — 2026-12-12
 
 First public downloadable evaluation release of three original local utilities.

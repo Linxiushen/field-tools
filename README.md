@@ -2,7 +2,7 @@
 
 Small, local-first tools for settlement checks and administrative handoffs.
 
-**[Download v0.1.0](https://github.com/Linxiushen/field-tools/releases/download/v0.1.0/field-tools-v0.1.0.zip)** · [Report a non-sensitive workflow problem](https://github.com/Linxiushen/field-tools/issues/new?template=workflow-feedback.yml)
+**[Download v0.1.1](https://github.com/Linxiushen/field-tools/releases/download/v0.1.1/field-tools-v0.1.1.zip)** · [Report a non-sensitive workflow problem](https://github.com/Linxiushen/field-tools/issues/new?template=workflow-feedback.yml)
 
 ## Start here: settlement-file comparison
 
